@@ -10,6 +10,7 @@ import WhyCourse from '../components/WhyCourse'
 import Pricing from '../components/Pricing'
 import Footer from '../components/Footer'
 import EnrollModal from '../components/EnrollModal'
+import CountdownTimer from '../components/CountdownTimer'
 
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false)
@@ -20,7 +21,12 @@ export default function Home() {
   return (
     <main>
       <Navbar />
-      <Hero onEnroll={openEnrollModal} />
+      <div className="fixed top-0 left-0 right-0 z-40 pt-[60px] sm:pt-[68px]">
+        <CountdownTimer onEnroll={openEnrollModal} />
+      </div>
+      <div className="pt-10">
+        <Hero onEnroll={openEnrollModal} />
+      </div>
       <Marquee />
       <Benefits />
       <Curriculum />
