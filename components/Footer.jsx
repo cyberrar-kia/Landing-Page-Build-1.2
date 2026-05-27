@@ -1,10 +1,9 @@
 'use client'
 import { Instagram, MessageCircle, Mail, Phone } from 'lucide-react'
 
-// ⬇️ UPDATE these
-const INSTAGRAM_URL = 'https://instagram.com/your_handle'
-const WHATSAPP_NUMBER = '2348000000000'
-const EMAIL = 'hello@yourdomain.com'
+const INSTAGRAM_URL = 'https://instagram.com/thedigitalgrowth.guy'
+const WHATSAPP_NUMBER = '2349160013685'
+const EMAIL = 'hello@thedigitalgrowth.guy'
 
 const scrollTo = (href) => {
   const el = document.querySelector(href)

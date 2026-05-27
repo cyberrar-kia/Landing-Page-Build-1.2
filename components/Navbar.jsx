@@ -10,8 +10,7 @@ const links = [
   { label: 'Contact', href: '#footer' },
 ]
 
-// ⬇️ UPDATE this WhatsApp number
-const WHATSAPP_NUMBER = '2348000000000'
+const WHATSAPP_NUMBER = '2349160013685'
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi!%20I%20already%20registered%20for%20the%20TikTok%20Ads%20Course%20and%20need%20access.`
 
 export default function Navbar() {

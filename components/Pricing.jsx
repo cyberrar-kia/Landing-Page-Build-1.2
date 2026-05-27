@@ -1,9 +1,8 @@
 'use client'
 import { CheckCircle2, Zap } from 'lucide-react'
 
-// ⬇️ UPDATE these
-const WHATSAPP_NUMBER = '2348000000000'
-const INSTAGRAM_URL = 'https://instagram.com/your_handle'
+const INSTAGRAM_URL = 'https://instagram.com/thedigitalgrowth.guy'
+const WHATSAPP_NUMBER = '2349160013685'
 
 const FEATURES = [
   'Full Course Access (9 Modules, 37 Lessons)',

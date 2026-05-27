@@ -4,9 +4,8 @@ import { useSearchParams } from 'next/navigation'
 import { CheckCircle2, MessageCircle, Instagram } from 'lucide-react'
 import { Suspense } from 'react'
 
-// ⬇️ UPDATE these
-const WHATSAPP_NUMBER = '2348000000000'
-const INSTAGRAM_URL = 'https://instagram.com/your_handle'
+const WHATSAPP_NUMBER = '2349160013685'
+const INSTAGRAM_URL = 'https://instagram.com/thedigitalgrowth.guy'
 
 const WA_MESSAGE = encodeURIComponent(
   "Hi! I just paid for the TikTok Ads Mastery Course and I'd like to get access. Here's my name: "
